@@ -45,3 +45,8 @@ GEMINI.md
 .agents/
 .github/copilot-instructions.md
 .github/instructions/
+# varlock: the schema holds names only and must stay committable
+!.env.schema
+
+# local packaged builds for using the apps
+build-release/

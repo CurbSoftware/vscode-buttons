@@ -19,6 +19,9 @@ tsconfig.json
 .buttons.json
 *.code-workspace
 release/**
+build-release/**
+youtube-demos/**
+.env.schema
 **/*.map
 node_modules/@vscode/codicons/src/**
 node_modules/@vscode/codicons/.github/**
